@@ -34,8 +34,6 @@ Resolver library
 .YS
 .P
 .SY int\~res_nquery(
-int\~anslen;
-.br
 .BI res_state\~ statep ,
 .br
 .BI const\~char\~* dname ,
@@ -48,8 +46,6 @@ int\~anslen;
 .YS .
 .P
 .SY int\~res_nsearch(
-int\~anslen;
-.br
 .BI res_state\~ statep ,
 .br
 .BI const\~char\~* dname ,
@@ -62,8 +58,6 @@ int\~anslen;
 .YS .
 .P
 .SY int\~res_nquerydomain(
-int\~anslen;
-.br
 .BI res_state\~ statep ,
 .br
 .BI const\~char\~* name ,
@@ -77,9 +71,6 @@ int\~anslen;
 .YS .
 .P
 .SY int\~res_nmkquery(
-int\~datalen,
-int\~buflen;
-.br
 .BI res_state\~ statep ,
 .BI int\~ op ,
 .br
@@ -98,9 +89,6 @@ int\~buflen;
 .YS .
 .P
 .SY int\~res_nsend(
-int\~msglen,
-int\~anslen;
-.br
 .BI res_state\~ statep ,
 .br
 .BI const\~unsigned\~char\~ msg [ msglen ],
@@ -111,8 +99,6 @@ int\~anslen;
 .YS .
 .P
 .SY int\~dn_comp(
-int\~length;
-.br
 .BI const\~char\~* exp_dn ,
 .br
 .BI unsigned\~char\~ comp_dn [ length ],
@@ -123,8 +109,6 @@ int\~length;
 .YS .
 .P
 .SY int\~dn_expand(
-int\~length;
-.br
 .BI const\~unsigned\~char\~* msg ,
 .BI const\~unsigned\~char\~* eomorig ,
 .BI const\~unsigned\~char\~* comp_dn ,
@@ -142,8 +126,6 @@ int\~length;
 .B [[deprecated]]
 .br
 .SY int\~res_query(
-int\~anslen;
-.br
 .BI const\~char\~* dname ,
 .br
 .BI int\~ class ,
@@ -156,8 +138,6 @@ int\~anslen;
 .B [[deprecated]]
 .br
 .SY int\~res_search(
-int\~anslen;
-.br
 .BI const\~char\~* dname ,
 .br
 .BI int\~ class ,
@@ -170,8 +150,6 @@ int\~anslen;
 .B [[deprecated]]
 .br
 .SY int\~res_querydomain(
-int\~anslen;
-.br
 .BI const\~char\~* name ,
 .BI const\~char\~* domain ,
 .br
@@ -185,9 +163,6 @@ int\~anslen;
 .B [[deprecated]]
 .br
 .SY int\~res_mkquery(
-int\~datalen,
-int\~buflen;
-.br
 .BI int\~ op ,
 .br
 .BI const\~char\~* dname ,
@@ -207,9 +182,6 @@ int\~buflen;
 .B [[deprecated]]
 .br
 .SY int\~res_send(
-int\~msglen,
-int\~anslen;
-.br
 .BI const\~unsigned\~char\~ msg [ msglen ],
 .BI int\~ msglen ,
 .br

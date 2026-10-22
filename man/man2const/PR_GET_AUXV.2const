@@ -17,8 +17,6 @@ Standard C library
 .fi
 .P
 .SY int\~prctl(
-size_t\~size;
-.br
 .B PR_GET_AUXV,
 .BI void\~ auxv [ size ],
 .BI unsigned\~long\~ size ,

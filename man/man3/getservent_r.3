@@ -16,8 +16,6 @@ Standard C library
 .fi
 .P
 .SY int\~getservent_r(
-size_t\~size;
-.br
 .BI struct\~servent\~*restrict\~ result_buf ,
 .br
 .BI char\~ buf [restrict\~ size ],
@@ -26,8 +24,6 @@ size_t\~size;
 .BI struct\~servent\~**restrict\~ result );
 .YS .
 .SY int\~getservbyname_r(
-size_t\~size;
-.br
 .BI const\~char\~*restrict\~ name ,
 .br
 .BI const\~char\~*restrict\~ proto ,
@@ -40,8 +36,6 @@ size_t\~size;
 .BI struct\~servent\~**restrict\~ result );
 .YS .
 .SY int\~getservbyport_r(
-size_t\~size;
-.br
 .BI int\~ port ,
 .br
 .BI const\~char\~*restrict\~ proto ,

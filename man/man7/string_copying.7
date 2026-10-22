@@ -51,24 +51,18 @@ strncat
 // Copy/catenate a string with truncation.
 .fi
 .SY ssize_t\~strtcpy(
-size_t\~dsize;
-.br
 .BI char\~ dst [restrict\~ dsize ],
 .BI const\~char\~*restrict\~ src ,
 .br
 .BI size_t\~ dsize );
 .YS .
 .SY size_t\~strlcpy(
-size_t\~dsize;
-.br
 .BI char\~ dst [restrict\~ dsize ],
 .BI const\~char\~*restrict\~ src ,
 .br
 .BI size_t\~ dsize );
 .YS .
 .SY size_t\~strlcat(
-size_t\~dsize;
-.br
 .BI char\~ dst [restrict\~ dsize ],
 .BI const\~char\~*restrict\~ src ,
 .br
@@ -81,16 +75,12 @@ size_t\~dsize;
 // and pad with null bytes.
 .fi
 .SY char\~*strncpy(
-size_t\~dsize;
-.br
 .BI char\~ dst [restrict\~ dsize ],
 .BI const\~char\~*restrict\~ src ,
 .br
 .BI size_t\~ dsize );
 .YS .
 .SY char\~*stpncpy(
-size_t\~dsize;
-.br
 .BI char\~ dst [restrict\~ dsize ],
 .BI const\~char\~*restrict\~ src ,
 .br
@@ -107,8 +97,6 @@ size_t\~dsize;
 // Catenate a null-padded character sequence into a string.
 .fi
 .SY char\~*strncat(
-size_t\~ssize;
-.br
 .BI char\~*restrict\~ dst ,
 .BI const\~char\~ src [restrict\~ ssize ],
 .br
@@ -119,8 +107,6 @@ size_t\~ssize;
 // Duplicate a null-padded character sequence into a string.
 .fi
 .SY char\~*strndup(
-size_t\~ssize;
-.br
 .BI const\~char\~ src [ ssize ],
 .BI size_t\~ ssize );
 .YS .
@@ -130,8 +116,6 @@ size_t\~ssize;
 // Chain-copy a length-bounded character sequence.
 .fi
 .SY void\~*mempcpy(
-size_t\~len;
-.br
 .BI void\~ dst [restrict\~ len ],
 .BI const\~void\~ src [restrict\~ len ],
 .br

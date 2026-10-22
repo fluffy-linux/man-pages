@@ -16,8 +16,6 @@ Standard C library
 .fi
 .P
 .SY int\~getrpcent_r(
-size_t\~size;
-.br
 .BI struct\~rpcent\~* result_buf ,
 .br
 .BI char\~ buf [ size ],
@@ -26,8 +24,6 @@ size_t\~size;
 .BI struct\~rpcent\~** result );
 .YS .
 .SY int\~getrpcbyname_r(
-size_t\~size;
-.br
 .BI const\~char\~* name ,
 .br
 .BI struct\~rpcent\~* result_buf ,
@@ -38,8 +34,6 @@ size_t\~size;
 .BI struct\~rpcent\~** result );
 .YS .
 .SY int\~getrpcbynumber_r(
-size_t\~size;
-.br
 .BI int\~ number ,
 .br
 .BI struct\~rpcent\~* result_buf ,

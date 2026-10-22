@@ -24,8 +24,6 @@ Standard C library
 .YS
 .P
 .SY int\~getpwnam_r(
-size_t\~size;
-.br
 .BI const\~char\~*restrict\~ name ,
 .BI struct\~passwd\~*restrict\~ pwd ,
 .br
@@ -35,8 +33,6 @@ size_t\~size;
 .BI struct\~passwd\~**restrict\~ result );
 .YS
 .SY int\~getpwuid_r(
-size_t\~size;
-.br
 .BI uid_t\~ uid ,
 .BI struct\~passwd\~*restrict\~ pwd ,
 .br

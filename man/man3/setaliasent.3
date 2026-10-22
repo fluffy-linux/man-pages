@@ -27,8 +27,6 @@ Standard C library
 .B void);
 .YS
 .SY int\~getaliasent_r(
-size_t\~size;
-.br
 .BI struct\~aliasent\~*restrict\~ result ,
 .BI char\~ buffer [restrict\~ size ],
 .BI size_t\~ size ,
@@ -39,8 +37,6 @@ size_t\~size;
 .BI const\~char\~* name );
 .YS .
 .SY int\~getaliasbyname_r(
-size_t\~size;
-.br
 .BI const\~char\~*restrict\~ name ,
 .br
 .BI struct\~aliasent\~*restrict\~ result ,

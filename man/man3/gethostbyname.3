@@ -33,8 +33,6 @@ Standard C library
 .BI const\~char\~* name );
 .YS
 .SY [[deprecated]]\~struct\~hostent\~*gethostbyaddr(
-socklen_t\~size;
-.br
 .BI const\~void\~ addr [ size ],
 .BI socklen_t\~ size ,
 .BI int\~ type );
@@ -65,8 +63,6 @@ socklen_t\~size;
 .YS
 .P
 .SY int\~gethostent_r(
-size_t\~bufsize;
-.br
 .BI struct\~hostent\~*restrict\~ ret ,
 .br
 .BI char\~ buf [restrict\~ bufsize ],
@@ -79,9 +75,6 @@ size_t\~bufsize;
 .B [[deprecated]]
 .br
 .SY int\~gethostbyaddr_r(
-socklen_t\~size,
-size_t\~bufsize;
-.br
 .BI const\~void\~ addr [restrict\~ size ],
 .BI socklen_t\~ size ,
 .br
@@ -98,8 +91,6 @@ size_t\~bufsize;
 .B [[deprecated]]
 .br
 .SY int\~gethostbyname_r(
-size_t\~bufsize;
-.br
 .BI const\~char\~*restrict\~ name ,
 .br
 .BI struct\~hostent\~*restrict\~ ret ,
@@ -113,8 +104,6 @@ size_t\~bufsize;
 .B [[deprecated]]
 .br
 .SY int\~gethostbyname2_r(
-size_t\~bufsize;
-.br
 .BI const\~char\~*restrict\~ name ,
 .BI int\~ af,
 .br

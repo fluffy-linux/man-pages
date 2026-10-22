@@ -16,8 +16,6 @@ Real-time library
 .fi
 .P
 .SY ssize_t\~mq_receive(
-size_t\~msg_len;
-.br
 .BI mqd_t\~ mqdes ,
 .BI char\~ msg_ptr [ msg_len ],
 .br
@@ -31,8 +29,6 @@ size_t\~msg_len;
 .fi
 .P
 .SY ssize_t\~mq_timedreceive(
-size_t\~msg_len;
-.br
 .BI mqd_t\~ mqdes ,
 .BI char\~*restrict\~ msg_ptr [ msg_len ],
 .br

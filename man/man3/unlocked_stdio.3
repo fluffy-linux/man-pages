@@ -55,18 +55,12 @@ Standard C library
 .YS
 .P
 .SY size_t\~fread_unlocked(
-size_t\~size,
-size_t\~n;
-.br
 .BI void\~ ptr [restrict\~ size \~*\~ n ],
 .BI size_t\~ size ,
 .BI size_t\~ n ,
 .BI FILE\~*restrict\~ stream );
 .YS .
 .SY size_t\~fwrite_unlocked(
-size_t\~size,
-size_t\~n;
-.br
 .BI const\~void\~ ptr [restrict\~ size \~*\~ n ],
 .BI size_t\~ size ,
 .BI size_t\~ n ,
@@ -74,8 +68,6 @@ size_t\~n;
 .YS .
 .P
 .SY char\~*fgets_unlocked(
-int\~n;
-.br
 .BI char\~ s [restrict\~ n ],
 .BI int\~ n ,
 .BI FILE\~*restrict\~ stream );
@@ -112,8 +104,6 @@ int\~n;
 .YS .
 .P
 .SY wchar_t\~*fgetws_unlocked(
-int\~n;
-.br
 .BI wchar_t\~ ws [restrict\~ n ],
 .BI int\~ n ,
 .BI FILE\~*restrict\~ stream );

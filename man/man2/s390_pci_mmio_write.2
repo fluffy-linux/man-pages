@@ -17,16 +17,12 @@ Standard C library
 .fi
 .P
 .SY int\~syscall(
-size_t\~length;
-.br
 .B SYS_s390_pci_mmio_write,
 .BI unsigned\~long\~ mmio_addr ,
 .BI const\~void\~ user_buffer [ length ],
 .BI size_t\~ length );
 .YS
 .SY int\~syscall(
-size_t\~length;
-.br
 .B SYS_s390_pci_mmio_read,
 .BI unsigned\~long\~ mmio_addr ,
 .BI void\~ user_buffer [ length ],

@@ -58,8 +58,6 @@ Standard C library
 .fi
 .P
 .SY int\~getspent_r(
-size_t\~size;
-.br
 .BI struct\~spwd\~* spbuf ,
 .br
 .BI char\~ buf [ size ],
@@ -67,8 +65,6 @@ size_t\~size;
 .BI struct\~spwd\~** spbufp );
 .YS .
 .SY int\~getspnam_r(
-size_t\~size;
-.br
 .BI const\~char\~* name ,
 .br
 .BI struct\~spwd\~* spbuf ,
@@ -79,8 +75,6 @@ size_t\~size;
 .YS .
 .P
 .SY int\~fgetspent_r(
-size_t\~size;
-.br
 .BI FILE\~* stream ,
 .br
 .BI struct\~spwd\~* spbuf ,
@@ -90,8 +84,6 @@ size_t\~size;
 .BI struct\~spwd\~** spbufp );
 .YS .
 .SY int\~sgetspent_r(
-size_t\~size;
-.br
 .BI const\~char\~* s ,
 .br
 .BI struct\~spwd\~* spbuf ,

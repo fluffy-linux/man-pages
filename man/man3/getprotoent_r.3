@@ -16,8 +16,6 @@ Standard C library
 .fi
 .P
 .SY int\~getprotoent_r(
-size_t\~size;
-.br
 .BI struct\~protoent\~*restrict\~ result_buf ,
 .br
 .BI char\~ buf [restrict\~ size ],
@@ -26,8 +24,6 @@ size_t\~size;
 .BI struct\~protoent\~**restrict\~ result );
 .YS .
 .SY int\~getprotobyname_r(
-size_t\~size;
-.br
 .BI const\~char\~*restrict\~ name ,
 .br
 .BI struct\~protoent\~*restrict\~ result_buf ,
@@ -38,8 +34,6 @@ size_t\~size;
 .BI struct\~protoent\~**restrict\~ result );
 .YS .
 .SY int\~getprotobynumber_r(
-size_t\~size;
-.br
 .BI int\~ proto ,
 .br
 .BI struct\~protoent\~*restrict\~ result_buf ,

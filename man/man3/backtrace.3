@@ -36,21 +36,15 @@ Standard C library
 .fi
 .P
 .SY int\~backtrace(
-int\~size;
-.br
 .BI void\~* buffer [ size ],
 .BI int\~ size );
 .YS .
 .P
 .SY char\~**backtrace_symbols(
-int\~size;
-.br
 .BI void\~*const\~ buffer [ size ],
 .BI int\~ size );
 .YS .
 .SY void\~backtrace_symbols_fd(
-int\~size;
-.br
 .BI void\~*const\~ buffer [ size ],
 .BI int\~ size ,
 .BI int\~ fd );

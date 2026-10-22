@@ -16,8 +16,6 @@ Standard C library
 .fi
 .P
 .SY int\~getnetent_r(
-size_t\~size;
-.br
 .BI struct\~netent\~*restrict\~ result_buf ,
 .br
 .BI char\~ buf [restrict\~ size ],
@@ -27,8 +25,6 @@ size_t\~size;
 .BI int\~*restrict\~ h_errnop );
 .YS .
 .SY int\~getnetbyname_r(
-size_t\~size;
-.br
 .BI const\~char\~*restrict\~ name ,
 .br
 .BI struct\~netent\~*restrict\~ result_buf ,
@@ -40,8 +36,6 @@ size_t\~size;
 .BI int\~*restrict\~ h_errnop );
 .YS .
 .SY int\~getnetbyaddr_r(
-size_t\~size;
-.br
 .BI uint32_t\~ net ,
 .BI int\~ type ,
 .br

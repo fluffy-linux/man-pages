@@ -23,8 +23,6 @@ Standard C library
 .fi
 .P
 .SY long\~syscall(
-size_t\~n;
-.br
 .B SYS_keyctl,
 .B KEYCTL_INSTANTIATE,
 .BI key_serial_t\~ key ,
@@ -35,8 +33,6 @@ size_t\~n;
 .BI key_serial_t\~ keyring );
 .YS
 .SY long\~syscall(
-size_t\~n;
-.br
 .B SYS_keyctl,
 .B KEYCTL_INSTANTIATE_IOV,
 .BI key_serial_t\~ key ,

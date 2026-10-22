@@ -20,8 +20,6 @@ Standard C library
 .fi
 .P
 .SY long\~syscall(
-size_t\~size;
-.br
 .B SYS_keyctl,
 .B KEYCTL_READ,
 .BI key_serial_t\~ key ,

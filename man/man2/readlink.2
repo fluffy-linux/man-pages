@@ -17,8 +17,6 @@ Standard C library
 .fi
 .P
 .SY ssize_t\~readlink(
-size_t\~bufsiz;
-.br
 .BI const\~char\~*restrict\~ path ,
 .BI char\~ buf [restrict\~ bufsiz ],
 .BI size_t\~ bufsiz );
@@ -30,8 +28,6 @@ size_t\~bufsiz;
 .fi
 .P
 .SY ssize_t\~readlinkat(
-size_t\~bufsiz;
-.br
 .BI int\~ dirfd ,
 .BI const\~char\~*restrict\~ path ,
 .BI char\~ buf [restrict\~ bufsiz ],
