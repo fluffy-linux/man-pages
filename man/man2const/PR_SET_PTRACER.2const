@@ -57,6 +57,11 @@ is set to indicate the error.
 is not 0,
 .BR PR_SET_PTRACER_ANY ,
 nor the PID of an existing process.
+.TP
+.B EINVAL
+The kernel was not configured with the
+.B CONFIG_SECURITY_YAMA
+option.
 .SH STANDARDS
 Linux.
 .SH HISTORY
