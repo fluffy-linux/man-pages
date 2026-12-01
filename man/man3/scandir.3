@@ -25,7 +25,7 @@ Standard C library
 .P
 .BI "int scandir(const char *restrict " dirp ,
 .BI "            struct dirent ***restrict " namelist ,
-.BI "            typeof(int (const struct dirent *)) *" filter ,
+.BI "            typeof(int (const struct dirent *)) *_Nullable " filter ,
 .B  "            typeof(int (const struct dirent **, const struct dirent **))"
 .BI "                *" compar );
 .P
@@ -37,7 +37,7 @@ Standard C library
 .P
 .BI "int scandirat(int " dirfd ", const char *restrict " dirp ,
 .BI "            struct dirent ***restrict " namelist ,
-.BI "            typeof(int (const struct dirent *)) *" filter ,
+.BI "            typeof(int (const struct dirent *)) *_Nullable " filter ,
 .B  "            typeof(int (const struct dirent **, const struct dirent **))"
 .BI "                *" compar );
 .fi
