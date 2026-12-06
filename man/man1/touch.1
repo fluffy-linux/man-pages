@@ -15,64 +15,71 @@ is supplied.
 A FILE argument string of \- is handled specially and causes touch to
 change the times of the file associated with standard output.
 .SH Options
-Mandatory arguments to long options are mandatory for short options too.
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#touch\-a
-\fB\-a\fP
+.B \-a
 .UE
 change only the access time
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#touch\-c
-\fB\-c, \-\-no\-create\fP
+.B \-\-no\-create
 .UE
+.TQ
+.B \-c
 do not create any files
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#touch\-d
-\fB\-d, \-\-date=\,STRING\fP
+.BI \-\-date= STRING
 .UE
+.TQ
+.BI \-d\~ STRING
 parse STRING and use it instead of current time
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#touch\-f
-\fB\-f\fP
+.B \-f
 .UE
 (ignored)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#touch\-h
-\fB\-h, \-\-no\-dereference\fP
+.B \-\-no\-dereference
 .UE
+.TQ
+.B \-h
 affect each symbolic link instead of any referenced file;
 useful only on systems that can change the timestamps of a symlink
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#touch\-m
-\fB\-m\fP
+.B \-m
 .UE
 change only the modification time
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#touch\-r
-\fB\-r, \-\-reference=\,FILE\fP
+.BI \-\-reference= FILE
 .UE
+.TQ
+.BI \-r\~ FILE
 use this file's times instead of current time
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#touch\-t
-\fB\-t [[CC]YY]MMDDhhmm[.ss]\fP
+.BR \-t\~ [[ \f[I]CC\f[] ] \f[I]YY\f[] ] \f[I]MMDDhhmm\f[] [ .\f[I]ss\f[] ]
 .UE
 use specified time instead of current time,
 with a date\-time format that differs from \fB\-d\fR's
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#touch\-\-time
-\fB\-\-time=WORD\fP
+.BI \-\-time= WORD
 .UE
 specify which time to change:
 access time (\fB\-a\fR): 'access', 'atime', 'use';
 modification time (\fB\-m\fR): 'modify', 'mtime'
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:touch#touch\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:touch#touch\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .SS Option arguments

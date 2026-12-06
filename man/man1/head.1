@@ -11,43 +11,54 @@ Print the first 10 lines of each FILE to standard output.
 With more than one FILE, precede each with a header giving the file name.
 .P
 With no FILE, or when FILE is \-, read standard input.
-.P
-Mandatory arguments to long options are mandatory for short options too.
+.SH Options
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#head\-c
-\fB\-c, \-\-bytes=\,[\-]NUM\fP
+.BR \-\-bytes= [ \- ] \f[I]NUM\f[]
 .UE
+.TQ
+.BR \-c\~ [ \- ] \f[I]NUM\f[]
 print the first NUM bytes of each file;
 with the leading '\-', print all but the last NUM bytes of each file
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#head\-n
-\fB\-n, \-\-lines=\,[\-]NUM\fP
+.BR \-\-lines= [ \- ] \f[I]NUM\f[]
 .UE
+.TQ
+.BR \-n\~ [ \- ] \f[I]NUM\f[]
 print the first NUM lines instead of the first 10;
 with the leading '\-', print all but the last NUM lines of each file
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#head\-q
-\fB\-q, \-\-quiet, \-\-silent\fP
+.B \-\-silent
 .UE
+.TQ
+.B \-\-quiet
+.TQ
+.B \-q
 never print headers giving file names
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#head\-v
-\fB\-v, \-\-verbose\fP
+.B \-\-verbose
 .UE
+.TQ
+.B \-v
 always print headers giving file names
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#head\-z
-\fB\-z, \-\-zero\-terminated\fP
+.B \-\-zero\-terminated
 .UE
+.TQ
+.B \-z
 line delimiter is NUL, not newline
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:head#head\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:head#head\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .P

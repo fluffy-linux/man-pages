@@ -10,71 +10,92 @@ nl \- number lines of files
 Write each FILE to standard output, with line numbers added.
 .P
 With no FILE, or when FILE is \-, read standard input.
-.P
-Mandatory arguments to long options are mandatory for short options too.
+.SH Options
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#nl\-b
-\fB\-b, \-\-body\-numbering=\,STYLE\fP
+.BI \-\-body\-numbering= STYLE
 .UE
+.TQ
+.BI \-b\~ STYLE
 use STYLE for numbering body lines
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#nl\-d
-\fB\-d, \-\-section\-delimiter=\,CC\fP
+.BI \-\-section\-delimiter= CC
 .UE
+.TQ
+.BI \-d\~ CC
 use CC for logical page delimiters
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#nl\-f
-\fB\-f, \-\-footer\-numbering=\,STYLE\fP
+.BI \-\-footer\-numbering= STYLE
 .UE
+.TQ
+.BI \-f\~ STYLE
 use STYLE for numbering footer lines
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#nl\-h
-\fB\-h, \-\-header\-numbering=\,STYLE\fP
+.BI \-\-header\-numbering= STYLE
 .UE
+.TQ
+.BI \-h\~ STYLE
 use STYLE for numbering header lines
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#nl\-i
-\fB\-i, \-\-line\-increment=\,NUMBER\fP
+.BI \-\-line\-increment= NUMBER
 .UE
+.TQ
+.BI \-i\~ NUMBER
 line number increment at each line
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#nl\-l
-\fB\-l, \-\-join\-blank\-lines=\,NUMBER\fP
+.BI \-\-join\-blank\-lines= NUMBER
 .UE
+.TQ
+.BI \-l\~ NUMBER
 group of NUMBER empty lines counted as one
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#nl\-n
-\fB\-n, \-\-number\-format=\,FORMAT\fP
+.BI \-\-number\-format= FORMAT
 .UE
+.TQ
+.BI \-n\~ FORMAT
 insert line numbers according to FORMAT
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#nl\-p
-\fB\-p, \-\-no\-renumber\fP
+.B \-\-no\-renumber
 .UE
+.TQ
+.B \-p
 do not reset line numbers for each section
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#nl\-s
-\fB\-s, \-\-number\-separator=\,STRING\fP
+.BI \-\-number\-separator= STRING
 .UE
+.TQ
+.BI \-s\~ STRING
 add STRING after (possible) line number
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#nl\-v
-\fB\-v, \-\-starting\-line\-number=\,NUMBER\fP
+.BI \-\-starting\-line\-number= NUMBER
 .UE
+.TQ
+.BI \-v\~ NUMBER
 first line number for each section
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#nl\-w
-\fB\-w, \-\-number\-width=\,NUMBER\fP
+.BI \-\-number\-width= NUMBER
 .UE
+.TQ
+.BI \-w\~ NUMBER
 use NUMBER columns for line numbers
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:nl#nl\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:nl#nl\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .P

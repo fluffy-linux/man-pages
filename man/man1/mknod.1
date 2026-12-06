@@ -12,31 +12,32 @@ mknod \- make block or character special files
 .SH Description
 Create the special file NAME of the given TYPE.
 .SH Options
-Mandatory arguments to long options are mandatory for short options too.
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#mknod\-m
-\fB\-m, \-\-mode=\,MODE\fP
+.BI \-\-mode= MODE
 .UE
+.TQ
+.BI \-m\~ MODE
 set file permission bits to MODE, not a=rw \- umask
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#mknod\-Z
-\fB\-Z\fP
+.B \-Z
 .UE
 set the SELinux security context to default type
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#mknod\-\-context
-\fB\-\-context[=CTX]\fP
+.BR \-\-context [ =\f[I]CTX\f[] ]
 .UE
 like \fB\-Z\fR, or if CTX is specified then set the
 SELinux or SMACK security context to CTX
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:mknod#mknod\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:mknod#mknod\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .SH Parameters

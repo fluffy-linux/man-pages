@@ -35,43 +35,53 @@ Only carefully-chosen contexts are likely to run successfully.
 Run a program in a different SELinux security context.
 With neither CONTEXT nor COMMAND, print the current security context.
 .P
-Mandatory arguments to long options are mandatory for short options too.
+.SH Options
 .TP
 CONTEXT
 Complete security context
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#runcon\-c
-\fB\-c, \-\-compute\fP
+.B \-\-compute
 .UE
+.TQ
+.B \-c
 compute process transition context before modifying
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#runcon\-t
-\fB\-t, \-\-type=\,TYPE\fP
+.BI \-\-type= TYPE
 .UE
+.TQ
+.BI \-t\~ TYPE
 type (for same role as parent)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#runcon\-u
-\fB\-u, \-\-user=\,USER\fP
+.BI \-\-user= USER
 .UE
+.TQ
+.BI \-u\~ USER
 user identity
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#runcon\-r
-\fB\-r, \-\-role=\,ROLE\fP
+.BI \-\-role= ROLE
 .UE
+.TQ
+.BI \-r\~ ROLE
 role
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#runcon\-l
-\fB\-l, \-\-range=\,RANGE\fP
+.BI \-\-range= RANGE
 .UE
+.TQ
+.BI \-l\~ RANGE
 levelrange
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:runcon#runcon\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:runcon#runcon\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .SH Exit status

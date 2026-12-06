@@ -11,46 +11,55 @@ timeout \- run a command with a time limit
 .SH Description
 Start COMMAND, and kill it if still running after DURATION.
 .SH Options
-Mandatory arguments to long options are mandatory for short options too.
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#timeout\-f
-\fB\-f, \-\-foreground\fP
+.B \-\-foreground
 .UE
+.TQ
+.B \-f
 when not running timeout directly from a shell prompt,
 allow COMMAND to read from the TTY and get TTY signals;
 in this mode, children of COMMAND will not be timed out
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#timeout\-k
-\fB\-k, \-\-kill\-after=\,DURATION\fP
+.BI \-\-kill\-after= DURATION
 .UE
+.TQ
+.BI \-k\~ DURATION
 also send a KILL signal if COMMAND is still running
 this long after the initial signal was sent
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#timeout\-p
-\fB\-p, \-\-preserve\-status\fP
+.B \-\-preserve\-status
 .UE
+.TQ
+.B \-p
 exit with the same status as COMMAND,
 even when the command times out
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#timeout\-s
-\fB\-s, \-\-signal=\,SIGNAL\fP
+.BI \-\-signal= SIGNAL
 .UE
+.TQ
+.BI \-s\~
 specify the signal to be sent on timeout;
 SIGNAL may be a name like 'HUP' or a number;
 see 'kill \fB\-l\fR' for a list of signals
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#timeout\-v
-\fB\-v, \-\-verbose\fP
+.B \-\-verbose
 .UE
+.TQ
+.B \-v
 diagnose to standard error any signal sent upon timeout
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:timeout#timeout\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:timeout#timeout\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .SS Option arguments

@@ -13,160 +13,193 @@ du \- estimate file space usage
 .SH Description
 Summarize device usage of the set of FILEs, recursively for directories.
 .SH Options
-Mandatory arguments to long options are mandatory for short options too.
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-0
-\fB\-0, \-\-null\fP
+.B \-\-null
 .UE
+.TQ
+.B \-0
 end each output line with NUL, not newline
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-a
-\fB\-a, \-\-all\fP
+.B \-\-all
 .UE
+.TQ
+.B \-a
 write counts for all files, not just directories
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-A
-\fB\-A, \-\-apparent\-size\fP
+.B \-\-apparent\-size
 .UE
+.TQ
+.B \-A
 print apparent sizes rather than device usage;
 although the apparent size is usually smaller, it may be
 larger due to holes in ('sparse') files,
 internal fragmentation, indirect blocks, etc.
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-B
-\fB\-B, \-\-block\-size=\,SIZE\fP
+.BI \-\-block\-size= SIZE
 .UE
+.TQ
+.BI \-B\~ SIZE
 scale sizes by SIZE before printing them; See SIZE format below;
 E.g., '\-BM' prints sizes in units of 1,048,576 bytes
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-b
-\fB\-b, \-\-bytes\fP
+.B \-\-bytes
 .UE
+.TQ
+.B \-b
 equivalent to '\-\-apparent\-size \fB\-\-block\-size\fR=\fI\,1'\/\fR
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-c
-\fB\-c, \-\-total\fP
+.B \-\-total
 .UE
+.TQ
+.B \-c
 produce a grand total
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-D
-\fB\-D, \-\-dereference\-args\fP
+.B \-\-dereference\-args
 .UE
+.TQ
+.B \-D
 dereference only symlinks that are listed on the command line
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-d
-\fB\-d, \-\-max\-depth=\,N\fP
+.BI \-\-max\-depth= N
 .UE
+.TQ
+.BI \-d N
 print the total for a directory (or file, with \fB\-\-all\fR)
 only if it is N or fewer levels below the command
 line argument;  \fB\-\-max\-depth\fR=\fI\,0\/\fR is the same as \fB\-\-summarize\fR
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-\-files0\-from
-\fB\-\-files0\-from=F\fP
+.BI \-\-files0\-from= F
 .UE
 summarize device usage of the NUL\-terminated file names
 specified in file F;  if F is \-, read names from standard input
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-H
-\fB\-H\fP
+.B \-H
 .UE
 equivalent to \fB\-\-dereference\-args\fR (\fB\-D\fR)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-h
-\fB\-h, \-\-human\-readable\fP
+.B \-\-human\-readable
 .UE
+.TQ
+.B \-h
 print sizes in human readable format (e.g., 1K 234M 2G)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-\-inodes
-\fB\-\-inodes\fP
+.B \-\-inodes
 .UE
 list inode usage information instead of block usage
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-k
-\fB\-k\fP
+.B \-k
 .UE
 like \fB\-\-block\-size\fR=\fI\,1K\/\fR
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-L
-\fB\-L, \-\-dereference\fP
+.B \-\-dereference
 .UE
+.TQ
+.B \-L
 dereference all symbolic links
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-l
-\fB\-l, \-\-count\-links\fP
+.B \-\-count\-links
 .UE
+.TQ
+.B \-l
 count sizes many times if hard linked
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-m
-\fB\-m\fP
+.B \-m
 .UE
 like \fB\-\-block\-size\fR=\fI\,1M\/\fR
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-P
-\fB\-P, \-\-no\-dereference\fP
+.B \-\-no\-dereference
 .UE
+.TQ
+.B \-P
 don't follow any symbolic links (this is the default)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-S
-\fB\-S, \-\-separate\-dirs\fP
+.B \-\-separate\-dirs
 .UE
+.TQ
+.B \-S
 for directories do not include size of subdirectories
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-\-si
-\fB\-\-si\fP
+.B \-\-si
 .UE
 like \fB\-h\fR, but use powers of 1000 not 1024
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-s
-\fB\-s, \-\-summarize\fP
+.B \-\-summarize
 .UE
+.TQ
+.B \-s
 display only a total for each argument
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-t
-\fB\-t, \-\-threshold=\,SIZE\fP
+.BI \-\-threshold= SIZE
 .UE
+.TQ
+.BI \-t\~ SIZE
 exclude entries smaller than SIZE if positive,
 or entries greater than SIZE if negative
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-\-time
-\fB\-\-time\fP
+.B \-\-time
 .UE
 show time of the last modification of any file in the directory,
 or any of its subdirectories
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-\-time
-\fB\-\-time=WORD\fP
+.BI \-\-time= WORD
 .UE
 show time as WORD instead of modification time:
 atime, access, use, ctime or status
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-\-time\-style
-\fB\-\-time\-style=STYLE\fP
+.BI \-\-time\-style= STYLE
 .UE
 time/date format with \fB\-\-time\fR; see TIME_STYLE below
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-X
-\fB\-X, \-\-exclude\-from=\,FILE\fP
+.BI \-\-exclude\-from= FILE
 .UE
+.TQ
+.BI \-X\~ FILE
 exclude files that match any pattern in FILE
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-\-exclude
-\fB\-\-exclude=PATTERN\fP
+.BI \-\-exclude= PATTERN
 .UE
 exclude files that match PATTERN
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#du\-x
-\fB\-x, \-\-one\-file\-system\fP
+.B \-\-one\-file\-system
 .UE
+.TQ
+.B \-x
 skip directories on different file systems
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:du#du\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:du#du\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .SS Option arguments

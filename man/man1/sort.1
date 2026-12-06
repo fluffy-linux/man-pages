@@ -13,169 +13,212 @@ sort \- sort lines of text files
 .SH Description
 Write sorted concatenation of all FILE(s) to standard output.
 .SH Options
-Mandatory arguments to long options are mandatory for short options too.
 .SS Ordering options
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-b
-\fB\-b, \-\-ignore\-leading\-blanks\fP
+.B \-\-ignore\-leading\-blanks
 .UE
+.TQ
+.B \-b
 ignore leading blanks when finding sort keys in each line
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-d
-\fB\-d, \-\-dictionary\-order\fP
+.B \-\-dictionary\-order
 .UE
+.TQ
+.B \-d
 consider only blanks and alphanumeric characters
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-f
-\fB\-f, \-\-ignore\-case\fP
+.B \-\-ignore\-case
 .UE
+.TQ
+.B \-f
 fold lower case to upper case characters
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-g
-\fB\-g, \-\-general\-numeric\-sort\fP
+.B \-\-general\-numeric\-sort
 .UE
+.TQ
+.B \-g
 compare according to general numerical value
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-i
-\fB\-i, \-\-ignore\-nonprinting\fP
+.B \-\-ignore\-nonprinting
 .UE
+.TQ
+.B \-i
 consider only printable characters
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-M
-\fB\-M, \-\-month\-sort\fP
+.B \-\-month\-sort
 .UE
+.TQ
+.B \-M
 compare (unknown) < 'JAN' < ... < 'DEC'
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-h
-\fB\-h, \-\-human\-numeric\-sort\fP
+.B \-\-human\-numeric\-sort
 .UE
+.TQ
+.B \-h
 compare human readable numbers (e.g., 2K 1G)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-n
-\fB\-n, \-\-numeric\-sort\fP
+.B \-\-numeric\-sort
 .UE
+.TQ
+.B \-n
 compare according to string numerical value;
 see full documentation for supported strings
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-R
-\fB\-R, \-\-random\-sort\fP
+.B \-\-random\-sort
 .UE
+.TQ
+.B \-R
 shuffle, but group identical keys.  See also \fBshuf\fP(1)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-\-random\-source
-\fB\-\-random\-source=FILE\fP
+.BI \-\-random\-source= FILE
 .UE
 get random bytes from FILE
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-r
-\fB\-r, \-\-reverse\fP
+.B \-\-reverse
 .UE
+.TQ
+.B \-r
 reverse the result of comparisons
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-\-sort
-\fB\-\-sort=WORD\fP
+.BI \-\-sort= WORD
 .UE
 sort according to WORD:
 general\-numeric \fB\-g\fR, human\-numeric \fB\-h\fR, month \fB\-M\fR,
 numeric \fB\-n\fR, random \fB\-R\fR, version \fB\-V\fR
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-V
-\fB\-V, \-\-version\-sort\fP
+.B \-\-version\-sort
 .UE
+.TQ
+.B \-V
 natural sort of (version) numbers within text
 .SS Other options
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-\-batch\-size
-\fB\-\-batch\-size=NMERGE\fP
+.BI \-\-batch\-size= NMERGE
 .UE
 merge at most NMERGE inputs at once; for more use temp files
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-c
-\fB\-c, \-\-check, \-\-check=\,diagnose\-first\fP
+.BR \-\-check [ =diagnose\-first ]
 .UE
+.TQ
+.B \-c
 check for sorted input; do not sort
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-C
-\fB\-C, \-\-check=\,quiet\/, \-\-check=\,silent\fP
+.BR \-\-check= { quiet | silent }
 .UE
+.TQ
+.B \-C
 like \fB\-c\fR, but do not report first bad line
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-\-compress\-program
-\fB\-\-compress\-program=PROG\fP
+.BI \-\-compress\-program= PROG
 .UE
 compress temporaries with PROG; decompress them with PROG \fB\-d\fR
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-\-debug
-\fB\-\-debug\fP
+.B \-\-debug
 .UE
 annotate the part of the line used to sort,
 and warn about questionable usage to standard error
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-\-files0\-from
-\fB\-\-files0\-from=F\fP
+.BI \-\-files0\-from= F
 .UE
 read input from the files specified by NUL\-terminated names in file F;
 If F is \-, read names from standard input
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-k
-\fB\-k, \-\-key=\,KEYDEF\fP
+.BI \-\-key= KEYDEF
 .UE
+.TQ
+.BI \-k\~ KEYDEF
 sort via a key; KEYDEF gives location and type
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-m
-\fB\-m, \-\-merge\fP
+.B \-\-merge
 .UE
+.TQ
+.B \-m
 merge already sorted files; do not sort
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-o
-\fB\-o, \-\-output=\,FILE\fP
+.B \-\-output= FILE
 .UE
+.TQ
+.B \-o\~ FILE
 write result to FILE instead of standard output
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-s
-\fB\-s, \-\-stable\fP
+.B \-\-stable
 .UE
+.TQ
+.B \-s
 stabilize sort by disabling last\-resort comparison
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-S
-\fB\-S, \-\-buffer\-size=\,SIZE\fP
+.BI \-\-buffer\-size= SIZE
 .UE
+.TQ
+.BI \-S\~ SIZE
 use SIZE for main memory buffer
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-t
-\fB\-t, \-\-field\-separator=\,SEP\fP
+.BI \-\-field\-separator= SEP
 .UE
+.TQ
+.BI \-t\~ SEP
 use SEP instead of non\-blank to blank transition
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-T
-\fB\-T, \-\-temporary\-directory=\,DIR\fP
+.BI \-\-temporary\-directory= DIR
 .UE
+.TQ
+.BI \-T\~ DIR
 use DIR for temporaries, not $TMPDIR or \fI\,/tmp\/\fP;
 multiple options specify multiple directories
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-\-parallel
-\fB\-\-parallel=N\fP
+.BI \-\-parallel= N
 .UE
 change the number of sorts run concurrently to N
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-u
-\fB\-u, \-\-unique\fP
+.B \-\-unique
 .UE
+.TQ
+.B \-u
 output only the first of lines with equal keys;
 with \fB\-c\fR, check for strict ordering
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#sort\-z
-\fB\-z, \-\-zero\-terminated\fP
+.B \-\-zero\-terminated
 .UE
+.TQ
+.B \-z
 line delimiter is NUL, not newline
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:sort#sort\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:sort#sort\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .SS Option arguments

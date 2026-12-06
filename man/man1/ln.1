@@ -32,87 +32,112 @@ When creating hard links, each TARGET must exist.  Symbolic links
 can hold arbitrary text; if later resolved, a relative link is
 interpreted in relation to its parent directory.
 .SH Options
-Mandatory arguments to long options are mandatory for short options too.
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#ln\-\-backup
-\fB\-\-backup[=CONTROL]\fP
+.BR \-\-backup [ =\f[I]CONTROL\f[] ]
 .UE
 make a backup of each existing destination file
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#ln\-b
-\fB\-b\fP
+.B \-b
 .UE
 like \fB\-\-backup\fR but does not accept an argument
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#ln\-d
-\fB\-d, \-F, \-\-directory\fP
+.B \-\-directory
 .UE
+.TQ
+.B \-d
+.TQ
+.B \-F
 allow the superuser to attempt to hard link directories,
 if supported by the system
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#ln\-f
-\fB\-f, \-\-force\fP
+.B \-\-force
 .UE
+.TQ
+.B \-f
 remove existing destination files
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#ln\-i
-\fB\-i, \-\-interactive\fP
+.B \-\-interactive
 .UE
+.TQ
+.B \-i
 prompt whether to remove destinations
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#ln\-L
-\fB\-L, \-\-logical\fP
+.B \-\-logical
 .UE
+.TQ
+.B \-L
 dereference TARGETs that are symbolic links
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#ln\-n
-\fB\-n, \-\-no\-dereference\fP
+.B \-\-no\-dereference
 .UE
+.TQ
+.B \-n
 treat LINK_NAME as a normal file
 if it is a symbolic link to a directory
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#ln\-P
-\fB\-P, \-\-physical\fP
+.B \-\-physical
 .UE
+.TQ
+.B \-P
 make hard links directly to symbolic links
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#ln\-r
-\fB\-r, \-\-relative\fP
+.B \-\-relative
 .UE
+.TQ
+.B \-r
 with \fB\-s\fR, create links relative to link location
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#ln\-s
-\fB\-s, \-\-symbolic\fP
+.B \-\-symbolic
 .UE
+.TQ
+.B \-s
 make symbolic links instead of hard links
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#ln\-S
-\fB\-S, \-\-suffix=\,SUFFIX\fP
+.BI \-\-suffix= SUFFIX
 .UE
+.TQ
+.BI \-S\~ SUFFIX
 override the usual backup suffix
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#ln\-t
-\fB\-t, \-\-target\-directory=\,DIRECTORY\fP
+.BI \-\-target\-directory= DIRECTORY
 .UE
+.TQ
+.BI \-t\~ DIRECTORY
 specify the DIRECTORY in which to create the links
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#ln\-T
-\fB\-T, \-\-no\-target\-directory\fP
+.B \-\-no\-target\-directory
 .UE
+.TQ
+.B \-T
 treat LINK_NAME as a normal file always
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#ln\-v
-\fB\-v, \-\-verbose\fP
+.B \-\-verbose
 .UE
+.TQ
+.B \-v
 print name of each linked file
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:ln#ln\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:ln#ln\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .SH ENVIRONMENT

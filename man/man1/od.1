@@ -32,114 +32,127 @@ at first byte printed, incremented when dump is progressing.
 For OFFSET and LABEL, a 0x or 0X prefix indicates hexadecimal;
 suffixes may be . for octal and b for multiply by 512.
 .SH Options
-Mandatory arguments to long options are mandatory for short options too.
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#od\-A
-\fB\-A, \-\-address\-radix=\,RADIX\fP
+.BI \-\-address\-radix= RADIX
 .UE
+.TQ
+.BI \-A\~ RADIX
 output format for file offsets;
 RADIX is one of [doxn], for Decimal, Octal, Hex or None
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#od\-\-endian
-\fB\-\-endian={big|little}\fP
+.BR \-\-endian= { big | little }
 .UE
 swap input bytes according the specified order
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#od\-j
-\fB\-j, \-\-skip\-bytes=\,BYTES\fP
+.BI \-\-skip\-bytes= BYTES
 .UE
+.TQ
+.BI \-j\~ BYTES
 skip BYTES input bytes first
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#od\-N
-\fB\-N, \-\-read\-bytes=\,BYTES\fP
+.BI \-\-read\-bytes= BYTES
 .UE
+.TQ
+.BI \-N\~ BYTES
 limit dump to BYTES input bytes
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#od\-S
-\fB\-S BYTES, \-\-strings[=\,BYTES]\fP
+.BR \-\-strings [ =\f[I]BYTES\f[] ]
 .UE
+.TQ
+.BI \-S\~ BYTES
 show only NUL terminated strings
 of at least BYTES (default 3) printable characters
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#od\-t
-\fB\-t, \-\-format=\,TYPE\fP
+.BI \-\-format= TYPE
 .UE
+.TQ
+.BI \-t\~ TYPE
 select output format or formats
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#od\-v
-\fB\-v, \-\-output\-duplicates\fP
+.B \-\-output\-duplicates
 .UE
+.TQ
+.B \-v
 do not use * to mark line suppression
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#od\-w
-\fB\-w[BYTES], \-\-width[=\,BYTES]\fP
+.BR \-\-width [ =\f[I]BYTES\f[] ]
 .UE
+.TQ
+.BR \-w\~ [ \f[I]BYTES\f[] ]
 output BYTES bytes per output line;
 32 is implied when BYTES is not specified
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#od\-\-traditional
-\fB\-\-traditional\fP
+.B \-\-traditional
 .UE
 accept arguments in third form above
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:od#od\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:od#od\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .SS "Traditional format specifications may be intermixed; they accumulate:"
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#od\-a
-\fB\-a\fP
+.B \-a
 .UE
 same as \fB\-t\fR a,  select named characters, ignoring high\-order bit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#od\-b
-\fB\-b\fP
+.B \-b
 .UE
 same as \fB\-t\fR o1, select octal bytes
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#od\-c
-\fB\-c\fP
+.B \-c
 .UE
 same as \fB\-t\fR c,  select printable characters or backslash escapes
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#od\-d
-\fB\-d\fP
+.B \-d
 .UE
 same as \fB\-t\fR u2, select unsigned decimal 2\-byte units
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#od\-f
-\fB\-f\fP
+.B \-f
 .UE
 same as \fB\-t\fR fF, select floats
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#od\-i
-\fB\-i\fP
+.B \-i
 .UE
 same as \fB\-t\fR dI, select decimal ints
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#od\-l
-\fB\-l\fP
+.B \-l
 .UE
 same as \fB\-t\fR dL, select decimal longs
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#od\-o
-\fB\-o\fP
+.B \-o
 .UE
 same as \fB\-t\fR o2, select octal 2\-byte units
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#od\-s
-\fB\-s\fP
+.B \-s
 .UE
 same as \fB\-t\fR d2, select decimal 2\-byte units
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#od\-x
-\fB\-x\fP
+.B \-x
 .UE
 same as \fB\-t\fR x2, select hexadecimal 2\-byte units
 .SS "TYPE is made up of one or more of these specifications:"

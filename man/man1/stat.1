@@ -8,50 +8,57 @@ stat \- display file or file system status
 .YS
 .SH Description
 Display file or file system status.
-.P
-Mandatory arguments to long options are mandatory for short options too.
+.SH Options
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#stat\-L
-\fB\-L, \-\-dereference\fP
+.B \-\-dereference
 .UE
+.TQ
+.B \-L
 follow links
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#stat\-f
-\fB\-f, \-\-file\-system\fP
+.B \-\-file\-system
 .UE
+.TQ
+.B \-f
 display file system status instead of file status
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#stat\-\-cached
-\fB\-\-cached=MODE\fP
+.BI \-\-cached= MODE
 .UE
 specify how to use cached attributes;
 useful on remote file systems. See MODE below
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#stat\-c
-\fB\-c, \-\-format=\,FORMAT\fP
+.BI \-\-format= FORMAT
 .UE
+.TQ
+.BI \-c\~ FORMAT
 use the specified FORMAT instead of the default;
 output a newline after each use of FORMAT
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#stat\-\-printf
-\fB\-\-printf=FORMAT\fP
+.BI \-\-printf= FORMAT
 .UE
 like \fB\-\-format\fR, but interpret backslash escapes,
 and do not output a mandatory trailing newline;
 if you want a newline, include \en in FORMAT
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#stat\-t
-\fB\-t, \-\-terse\fP
+.B \-\-terse
 .UE
+.TQ
+.B \-t
 print the information in terse form
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:stat#stat\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:stat#stat\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .P

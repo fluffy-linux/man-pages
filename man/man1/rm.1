@@ -29,69 +29,79 @@ not affirmative, the file is skipped.
 .SH Options
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#rm\-f
-\fB\-f, \-\-force\fP
+.B \-\-force
 .UE
+.TQ
+.B \-f
 ignore nonexistent files and arguments, never prompt
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#rm\-i
-\fB\-i\fP
+.B \-i
 .UE
 prompt before every removal
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#rm\-I
-\fB\-I\fP
+.B \-I
 .UE
 prompt once before removing more than three files,
 or when removing recursively; less intrusive than \fB\-i\fR,
 while still giving protection against most mistakes
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#rm\-\-interactive
-\fB\-\-interactive[=WHEN]\fP
+.BR \-\-interactive [ =\f[I]WHEN\f[] ]
 .UE
 prompt according to WHEN: never, once (\fB\-I\fR), or always (\fB\-i\fR);
 without WHEN, prompt always
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#rm\-\-one\-file\-system
-\fB\-\-one\-file\-system\fP
+.B \-\-one\-file\-system
 .UE
 when removing a hierarchy recursively,
 skip any directory that is on a file system different
 from that of the corresponding command line argument
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#rm\-\-no\-preserve\-root
-\fB\-\-no\-preserve\-root\fP
+.B \-\-no\-preserve\-root
 .UE
 do not treat '/' specially
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#rm\-\-preserve\-root
-\fB\-\-preserve\-root[=all]\fP
+.BR \-\-preserve\-root [ =all ]
 .UE
 do not remove '/' (default);
 with 'all', reject any command line argument
 on a separate device from its parent
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#rm\-r
-\fB\-r, \-R, \-\-recursive\fP
+.B \-\-recursive
 .UE
+.TQ
+.B \-r
+.TQ
+.B \-R
 remove directories and their contents recursively
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#rm\-d
-\fB\-d, \-\-dir\fP
+.B \-\-dir
 .UE
+.TQ
+.B \-d
 remove empty directories
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#rm\-v
-\fB\-v, \-\-verbose\fP
+.B \-\-verbose
 .UE
+.TQ
+.B \-v
 explain what is being done
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:rm#rm\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:rm#rm\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .SH CAVEATS

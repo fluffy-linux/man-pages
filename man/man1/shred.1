@@ -12,61 +12,72 @@ for even very expensive hardware probing to recover the data.
 .SH Parameters
 If FILE is \-, shred standard output.
 .SH Options
-Mandatory arguments to long options are mandatory for short options too.
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#shred\-f
-\fB\-f, \-\-force\fP
+.B \-\-force
 .UE
+.TQ
+.B \-f
 change permissions to allow writing if necessary
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#shred\-n
-\fB\-n, \-\-iterations=\,N\fP
+.BI \-\-iterations= N
 .UE
+.TQ
+.BI \-n\~ N
 overwrite N times instead of the default (3)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#shred\-\-random\-source
-\fB\-\-random\-source=FILE\fP
+.BI \-\-random\-source= FILE
 .UE
 get random bytes from FILE
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#shred\-s
-\fB\-s, \-\-size=\,N\fP
+.BI \-\-size= N
 .UE
+.TQ
+.BI \-s\~ N
 shred this many bytes (suffixes like K, M, G accepted)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#shred\-u
-\fB\-u\fP
+.B \-u
 .UE
 deallocate and remove file after overwriting
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#shred\-\-remove
-\fB\-\-remove[=HOW]\fP
+.BR \-\-remove [ =\f[I]HOW\f[] ]
 .UE
 like \fB\-u\fR but give control on HOW to delete;  See below
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#shred\-v
-\fB\-v, \-\-verbose\fP
+.B \-\-verbose
 .UE
+.TQ
+.B \-v
 show details of data and metadata operations performed
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#shred\-x
-\fB\-x, \-\-exact\fP
+.B \-\-exact
 .UE
+.TQ
+.B \-x
 do not round file sizes up to the next full block;
 this is the default for non\-regular files
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#shred\-z
-\fB\-z, \-\-zero\fP
+.B \-\-zero
 .UE
+.TQ
+.B \-z
 add a final overwrite with zeros to hide shredding
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:shred#shred\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:shred#shred\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .SS Option arguments

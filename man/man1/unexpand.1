@@ -9,26 +9,31 @@ unexpand \- convert spaces to tabs
 .SH Description
 Convert blanks in each FILE to tabs, writing to standard output.
 .SH Options
-Mandatory arguments to long options are mandatory for short options too.
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#unexpand\-a
-\fB\-a, \-\-all\fP
+.B \-\-all
 .UE
+.TQ
+.B \-a
 convert all blanks, instead of just initial blanks
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#unexpand\-\-first\-only
-\fB\-\-first\-only\fP
+.B \-\-first\-only
 .UE
 convert only leading sequences of blanks (overrides \fB\-a\fR)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#unexpand\-t
-\fB\-t, \-\-tabs=\,N\fP
+.BI \-\-tabs= N
 .UE
+.TQ
+.BI \-t\~ N
 have tabs N characters apart instead of 8 (enables \fB\-a\fR)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#unexpand\-t
-\fB\-t, \-\-tabs=\,LIST\fP
+.BI \-\-tabs= LIST
 .UE
+.TQ
+.BI \-t\~ LIST
 use comma separated list of tab positions.
 The last specified position can be prefixed with '/'
 to specify a tab size to use after the last
@@ -37,12 +42,12 @@ can be used to align remaining tab stops relative to
 the last specified tab stop instead of the first column
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:unexpand#unexpand\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:unexpand#unexpand\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .SH Parameters

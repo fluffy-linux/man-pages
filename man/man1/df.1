@@ -28,98 +28,117 @@ knowledge of file system structures.
 Show information about the file system on which each FILE resides,
 or all file systems by default.
 .SH Options
-Mandatory arguments to long options are mandatory for short options too.
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#df\-a
-\fB\-a, \-\-all\fP
+.B \-\-all
 .UE
+.TQ
+.B \-a
 include pseudo, duplicate, inaccessible file systems
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#df\-B
-\fB\-B, \-\-block\-size=\,SIZE\fP
+.BI \-\-block\-size= SIZE
 .UE
+.TQ
+.BI \-B\~ SIZE
 scale sizes by SIZE before printing them; see SIZE format below;
 E.g., '\-BM' prints sizes in units of 1,048,576 bytes
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#df\-h
-\fB\-h, \-\-human\-readable\fP
+.B \-\-human\-readable
 .UE
+.TQ
+.B \-h
 print sizes in powers of 1024 (e.g., 1023M)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#df\-H
-\fB\-H, \-\-si\fP
+.B \-\-si
 .UE
+.TQ
+.B \-H
 print sizes in powers of 1000 (e.g., 1.1G)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#df\-i
-\fB\-i, \-\-inodes\fP
+.B \-\-inodes
 .UE
+.TQ
+.B \-i
 list inode information instead of block usage
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#df\-k
-\fB\-k\fP
+.B \-k
 .UE
 like \fB\-\-block\-size\fR=\fI\,1K\/\fR
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#df\-l
-\fB\-l, \-\-local\fP
+.B \-\-local
 .UE
+.TQ
+.B \-l
 limit listing to local file systems
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#df\-\-no\-sync
-\fB\-\-no\-sync\fP
+.B \-\-no\-sync
 .UE
 do not invoke sync before getting usage info (default)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#df\-\-output
-\fB\-\-output[=FIELD_LIST]\fP
+.BR \-\-output [ =\f[I]FIELD_LIST\f[] ]
 .UE
 use the output format defined by FIELD_LIST,
 or print all fields if FIELD_LIST is omitted
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#df\-P
-\fB\-P, \-\-portability\fP
+.B \-\-portability
 .UE
+.TQ
+.B \-P
 use the POSIX output format
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#df\-\-sync
-\fB\-\-sync\fP
+.B \-\-sync
 .UE
 invoke sync before getting usage info
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#df\-\-total
-\fB\-\-total\fP
+.B \-\-total
 .UE
 elide all entries insignificant to available space,
 and produce a grand total
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#df\-t
-\fB\-t, \-\-type=\,TYPE\fP
+.BI \-\-type= TYPE
 .UE
+.TQ
+.BI \-t\~ TYPE
 limit listing to file systems of type TYPE
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#df\-T
-\fB\-T, \-\-print\-type\fP
+.B \-\-print\-type
 .UE
+.TQ
+.B \-T
 print file system type
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#df\-x
-\fB\-x, \-\-exclude\-type=\,TYPE\fP
+.BI \-\-exclude\-type= TYPE
 .UE
+.TQ
+.BI \-x\~ TYPE
 limit listing to file systems not of type TYPE
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#df\-v
-\fB\-v\fP
+.B \-v
 .UE
 (ignored)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:df#df\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:df#df\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .SS Option arguments

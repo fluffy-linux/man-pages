@@ -31,123 +31,144 @@ In the first three forms, copy SOURCE to DEST or multiple SOURCE(s) to
 the existing DIRECTORY, while setting permission modes and owner/group.
 In the 4th form, create all components of the given DIRECTORY(ies).
 .SH Options
-Mandatory arguments to long options are mandatory for short options too.
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#install\-\-backup
-\fB\-\-backup[=CONTROL]\fP
+.BR \-\-backup [ =\f[I]CONTROL\f[] ]
 .UE
 make a backup of each existing destination file
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#install\-b
-\fB\-b\fP
+.B \-b
 .UE
 like \fB\-\-backup\fR but does not accept an argument
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#install\-c
-\fB\-c\fP
+.B \-c
 .UE
 (ignored)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#install\-C
-\fB\-C, \-\-compare\fP
+.B \-\-compare
 .UE
+.TQ
+.B \-C
 compare content of source and destination files,
 and if no change to content, ownership, and permissions,
 do not modify the destination at all
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#install\-d
-\fB\-d, \-\-directory\fP
+.B \-\-directory
 .UE
+.TQ
+.B \-d
 treat all arguments as directory names;
 create all components of the specified directories
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#install\-D
-\fB\-D\fP
+.B \-D
 .UE
 create all leading components of DEST except the last,
 or all components of \fB\-\-target\-directory\fR,
 then copy SOURCE to DEST
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#install\-\-debug
-\fB\-\-debug\fP
+.B \-\-debug
 .UE
 explain how a file is copied.  Implies \fB\-v\fR
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#install\-g
-\fB\-g, \-\-group=\,GROUP\fP
+.BI \-\-group= GROUP
 .UE
+.TQ
+.BI \-g\~ GROUP
 set group ownership, instead of process' current group
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#install\-m
-\fB\-m, \-\-mode=\,MODE\fP
+.BI \-\-mode= MODE
 .UE
+.TQ
+.BI \-m\~ MODE
 set permission mode (as in chmod), instead of rwxr\-xr\-x
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#install\-o
-\fB\-o, \-\-owner=\,OWNER\fP
+.BI \-\-owner= OWNER
 .UE
+.TQ
+.BI \-o\~ OWNER
 set ownership (super\-user only)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#install\-p
-\fB\-p, \-\-preserve\-timestamps\fP
+.B \-\-preserve\-timestamps
 .UE
+.TQ
+.B \-p
 apply access/modification times of SOURCE files
 to corresponding destination files
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#install\-s
-\fB\-s, \-\-strip\fP
+.B \-\-strip
 .UE
+.TQ
+.B \-s
 strip symbol tables
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#install\-\-strip\-program
-\fB\-\-strip\-program=PROGRAM\fP
+.BI \-\-strip\-program= PROGRAM
 .UE
 program used to strip binaries
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#install\-S
-\fB\-S, \-\-suffix=\,SUFFIX\fP
+.BI \-\-suffix= SUFFIX
 .UE
+.TQ
+.BI \-S\~ SUFFIX
 override the usual backup suffix
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#install\-t
-\fB\-t, \-\-target\-directory=\,DIRECTORY\fP
+.BI \-\-target\-directory= DIRECTORY
 .UE
+.TQ
+.BI \-t\~ DIRECTORY
 copy all SOURCE arguments into DIRECTORY
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#install\-T
-\fB\-T, \-\-no\-target\-directory\fP
+.B \-\-no\-target\-directory
 .UE
+.TQ
+.B \-T
 treat DEST as a normal file
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#install\-v
-\fB\-v, \-\-verbose\fP
+.B \-\-verbose
 .UE
+.TQ
+.B \-v
 print the name of each created file or directory
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#install\-\-preserve\-context
-\fB\-\-preserve\-context\fP
+.B \-\-preserve\-context
 .UE
 preserve SELinux security context
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#install\-Z
-\fB\-Z\fP
+.B \-Z
 .UE
 set SELinux security context of destination file
 and each created directory, to default type
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#install\-\-context
-\fB\-\-context[=CTX]\fP
+.BR \-\-context [ =\f[I]CTX\f[] ]
 .UE
 like \fB\-Z\fR, or if CTX is specified then set the
 SELinux or SMACK security context to CTX
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:install#install\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:install#install\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .SH ENVIRONMENT

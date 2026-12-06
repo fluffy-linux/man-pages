@@ -13,72 +13,86 @@ writing to OUTPUT (or standard output).
 .SH Options
 With no options, matching lines are merged to the first occurrence.
 .P
-Mandatory arguments to long options are mandatory for short options too.
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#uniq\-c
-\fB\-c, \-\-count\fP
+.B \-\-count
 .UE
+.TQ
+.B \-c
 prefix lines by the number of occurrences
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#uniq\-d
-\fB\-d, \-\-repeated\fP
+.B \-\-repeated
 .UE
+.TQ
+.B \-d
 only print duplicate lines, one for each group
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#uniq\-D
-\fB\-D\fP
+.B \-D
 .UE
 print all duplicate lines
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#uniq\-\-all\-repeated
-\fB\-\-all\-repeated[=METHOD]\fP
+.BI \-\-all\-repeated[ =\f[I]METHOD\f[] ]
 .UE
 like \fB\-D\fR, but allow separating groups with an empty line;
 METHOD={none(default),prepend,separate}
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#uniq\-f
-\fB\-f, \-\-skip\-fields=\,N\fP
+.BI \-\-skip\-fields= N
 .UE
+.TQ
+.BI \-f\~ N
 avoid comparing the first N fields
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#uniq\-\-group
-\fB\-\-group[=METHOD]\fP
+.BI \-\-group[ =\f[I]METHOD\f[] ]
 .UE
 show all items, separating groups with an empty line;
 METHOD={separate(default),prepend,append,both}
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#uniq\-i
-\fB\-i, \-\-ignore\-case\fP
+.B \-\-ignore\-case
 .UE
+.B \-i
 ignore differences in case when comparing
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#uniq\-s
-\fB\-s, \-\-skip\-chars=\,N\fP
+.BI \-\-skip\-chars= N
 .UE
+.TQ
+.BI \-s\~ N
 avoid comparing the first N characters
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#uniq\-u
-\fB\-u, \-\-unique\fP
+.B \-\-unique
 .UE
+.TQ
+.B \-u
 only print unique lines
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#uniq\-z
-\fB\-z, \-\-zero\-terminated\fP
+.B \-\-zero\-terminated
 .UE
+.TQ
+.B \-z
 line delimiter is NUL, not newline
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#uniq\-w
-\fB\-w, \-\-check\-chars=\,N\fP
+.BI \-\-check\-chars= N
 .UE
+.TQ
+.BI \-w\~ N
 compare no more than N characters in lines
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:uniq#uniq\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:uniq#uniq\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .P

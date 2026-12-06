@@ -13,29 +13,37 @@ If TEMPLATE is not specified, use tmp.XXXXXXXXXX, and \fB\-\-tmpdir\fR is implie
 Files are created u+rw, and directories u+rwx, minus umask restrictions.
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#mktemp\-d
-\fB\-d, \-\-directory\fP
+.B \-\-directory
 .UE
+.TQ
+.B \-d
 create a directory, not a file
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#mktemp\-u
-\fB\-u, \-\-dry\-run\fP
+.B \-\-dry\-run
 .UE
+.TQ
+.B \-u
 do not create anything; merely print a name (unsafe)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#mktemp\-q
-\fB\-q, \-\-quiet\fP
+.B \-\-quiet
 .UE
+.TQ
+.B \-q
 suppress diagnostics about file/dir\-creation failure
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#mktemp\-\-suffix
-\fB\-\-suffix=SUFF\fP
+.BI \-\-suffix= SUFF
 .UE
 append SUFF to TEMPLATE; SUFF must not contain a slash.
 This option is implied if TEMPLATE does not end in X
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#mktemp\-p
-\fB\-p DIR, \-\-tmpdir[=\,DIR]\fP
+.BI \-\-tmpdir [ =\f[I]DIR\f[] ]
 .UE
+.TQ
+.BI \-p\~ DIR
 interpret TEMPLATE relative to DIR;
 if DIR is not specified, use $TMPDIR if set, else \fI\,/tmp\/\fP.
 With this option, TEMPLATE must not be an absolute name;
@@ -43,19 +51,19 @@ unlike with \fB\-t\fR, TEMPLATE may contain slashes,
 but mktemp creates only the final component
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#mktemp\-t
-\fB\-t\fP
+.B \-t
 .UE
 interpret TEMPLATE as a single file name component,
 relative to a directory: $TMPDIR, if set;
 else the directory specified via \fB\-p\fR; else \fI\,/tmp\/\fP [deprecated]
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:mktemp#mktemp\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:mktemp#mktemp\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .SH Authors

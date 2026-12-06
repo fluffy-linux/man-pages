@@ -12,51 +12,64 @@ Output pieces of FILE separated by PATTERN(s) to files 'xx00', 'xx01', ...,
 and output byte counts of each piece to standard output.
 .P
 Read standard input if FILE is \-
-.P
-Mandatory arguments to long options are mandatory for short options too.
+.SH Options
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#csplit\-b
-\fB\-b, \-\-suffix\-format=\,FORMAT\fP
+.BI \-\-suffix\-format= FORMAT
 .UE
+.TQ
+.BI \-b\~ FORMAT
 use sprintf FORMAT instead of %02d
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#csplit\-f
-\fB\-f, \-\-prefix=\,PREFIX\fP
+.BI \-\-prefix= PREFIX
 .UE
+.TQ
+.BI \-f\~ PREFIX
 use PREFIX instead of 'xx'
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#csplit\-k
-\fB\-k, \-\-keep\-files\fP
+.B \-\-keep\-files
 .UE
+.TQ
+.B \-k
 do not remove output files on errors
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#csplit\-\-suppress\-matched
-\fB\-\-suppress\-matched\fP
+.B \-\-suppress\-matched
 .UE
 suppress the lines matching PATTERN
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#csplit\-n
-\fB\-n, \-\-digits=\,DIGITS\fP
+.BI \-\-digits= DIGITS
 .UE
+.TQ
+.BI \-n\~ DIGITS
 use specified number of digits instead of 2
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#csplit\-s
-\fB\-s, \-\-quiet, \-\-silent\fP
+.B \-\-quiet
 .UE
+.TQ
+.B \-\-silent
+.TQ
+.B \-s
 do not print counts of output file sizes
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#csplit\-z
-\fB\-z, \-\-elide\-empty\-files\fP
+.B \-\-elide\-empty\-files
 .UE
+.TQ
+.B \-z
 suppress empty output files
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:csplit#csplit\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:csplit#csplit\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .SS "Each PATTERN may be:"

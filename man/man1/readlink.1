@@ -13,59 +13,74 @@ for canonicalization functionality.
 Print value of a symbolic link or canonical file name
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#readlink\-f
-\fB\-f, \-\-canonicalize\fP
+.B \-\-canonicalize
 .UE
+.TQ
+.B \-f
 canonicalize by following every symlink
 in every component of the given name recursively;
 all but the last component must exist
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#readlink\-e
-\fB\-e, \-\-canonicalize\-existing\fP
+.B \-\-canonicalize\-existing
 .UE
+.TQ
+.B \-e
 canonicalize by following every symlink
 in every component of the given name recursively;
 all components must exist
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#readlink\-m
-\fB\-m, \-\-canonicalize\-missing\fP
+.B \-\-canonicalize\-missing
 .UE
+.TQ
+.B \-m
 canonicalize by following every symlink
 in every component of the given name recursively,
 without requirements on components existence
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#readlink\-n
-\fB\-n, \-\-no\-newline\fP
+.B \-\-no\-newline
 .UE
+.TQ
+.B \-n
 do not output the trailing delimiter
-.HP
-.UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#readlink\-q
-\fB\-q, \-\-quiet\fP
-.UE
 .TP
-.UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#readlink\-s
-\fB\-s, \-\-silent\fP
+.UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#readlink\-q
+.B \-\-quiet
 .UE
+.TQ
+.B \-q
+.TQ
+.B \-\-silent
+.UE
+.TQ
+.B \-s
 suppress most error messages
 (on by default if POSIXLY_CORRECT is not set)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#readlink\-v
-\fB\-v, \-\-verbose\fP
+.B \-\-verbose
 .UE
+.TQ
+.B \-v
 report error messages
 (on by default if POSIXLY_CORRECT is set)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#readlink\-z
-\fB\-z, \-\-zero\fP
+.B \-\-zero
 .UE
+.TQ
+.B \-z
 end each output line with NUL, not newline
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:readlink#readlink\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:readlink#readlink\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .SH Authors

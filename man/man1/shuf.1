@@ -19,51 +19,61 @@ shuf \- generate random permutations
 Write a random permutation of the input lines to standard output.
 .P
 With no FILE, or when FILE is \-, read standard input.
-.P
-Mandatory arguments to long options are mandatory for short options too.
+.SH Options
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#shuf\-e
-\fB\-e, \-\-echo\fP
+.B \-\-echo
 .UE
+.TQ
+.B \-e
 treat each ARG as an input line
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#shuf\-i
-\fB\-i, \-\-input\-range=\,LO\-HI\fP
+.BI \-\-input\-range= LO \- HI
 .UE
+.TQ
+.BI \-i\~ LO \- HI
 treat each number LO through HI as an input line
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#shuf\-n
-\fB\-n, \-\-head\-count=\,COUNT\fP
+.BI \-\-head\-count= COUNT
 .UE
+.TQ
+.BI \-n\~ COUNT
 output at most COUNT lines
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#shuf\-o
-\fB\-o, \-\-output=\,FILE\fP
+.BI \-\-output= FILE
 .UE
+.BI \-o\~ FILE
 write result to FILE instead of standard output
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#shuf\-\-random\-source
-\fB\-\-random\-source=FILE\fP
+.BI \-\-random\-source= FILE
 .UE
 get random bytes from FILE
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#shuf\-r
-\fB\-r, \-\-repeat\fP
+.B \-\-repeat
 .UE
+.TQ
+.B \-r
 output lines can be repeated
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#shuf\-z
-\fB\-z, \-\-zero\-terminated\fP
+.B \-\-zero\-terminated
 .UE
+.TQ
+.B \-z
 line delimiter is NUL, not newline
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:shuf#shuf\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:shuf#shuf\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .SH Authors

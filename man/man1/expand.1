@@ -10,22 +10,27 @@ expand \- convert tabs to spaces
 Convert tabs in each FILE to spaces, writing to standard output.
 .P
 With no FILE, or when FILE is \-, read standard input.
-.P
-Mandatory arguments to long options are mandatory for short options too.
+.SH Options
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#expand\-i
-\fB\-i, \-\-initial\fP
+.B \-\-initial
 .UE
+.TQ
+.B \-i
 do not convert tabs after non blanks
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#expand\-t
-\fB\-t, \-\-tabs=\,N\fP
+.BI \-\-tabs= N
 .UE
+.TQ
+.BI \-t\~ N
 have tabs N characters apart, not 8
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#expand\-t
-\fB\-t, \-\-tabs=\,LIST\fP
+.BI \-\-tabs= LIST
 .UE
+.TQ
+.BI \-t\~ LIST
 use comma separated list of tab positions.
 The last specified position can be prefixed with '/'
 to specify a tab size to use after the last
@@ -34,12 +39,12 @@ can be used to align remaining tab stops relative to
 the last specified tab stop instead of the first column
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:expand#expand\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:expand#expand\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .SH Authors

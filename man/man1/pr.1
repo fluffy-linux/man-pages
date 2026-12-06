@@ -9,155 +9,204 @@ pr \- convert text files for printing
 .SH Description
 Paginate or columnate FILE(s) for printing.
 .SH Options
-Mandatory arguments to long options are mandatory for short options too.
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-\-pages
-\fB+FIRST_PAGE[:LAST_PAGE], \-\-pages=\,FIRST_PAGE[:LAST_PAGE]\fP
+.BR \-\-pages\f[I]FIRST_PAGE\f[] [ :\f[I]LAST_PAGE\f[] ]
 .UE
+.TQ
+.BR +\f[I]FIRST_PAGE\f[] [ :\f[I]LAST_PAGE\f[] ]
 begin [stop] printing with page FIRST_[LAST_]PAGE
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-COLS
-\fB\-COLS, \-\-columns=\,COLS\fP
+.BI \-\-columns= COLS
 .UE
+.TQ
+.BI \- COLS
 output COLS columns and print columns down, unless \fB\-a\fR is used.
 Balance number of lines in the columns on each page
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-a
-\fB\-a, \-\-across\fP
+.B \-\-across
 .UE
+.TQ
+.B \-a
 print columns across rather than down, used together with \fB\-COLUMN\fR
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-c
-\fB\-c, \-\-show\-control\-chars\fP
+.B \-\-show\-control\-chars
 .UE
+.TQ
+.B \-c
 use hat notation (^G) and octal backslash notation
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-d
-\fB\-d, \-\-double\-space\fP
+.B \-\-double\-space
 .UE
+.TQ
+.B \-d
 double space the output
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-D
-\fB\-D, \-\-date\-format=\,FORMAT\fP
+.BI \-\-date\-format= FORMAT
 .UE
+.TQ
+.BI \-D\~ FORMAT
 use FORMAT for the header date
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-e
-\fB\-e[CHAR[WIDTH]], \-\-expand\-tabs[=\,CHAR[WIDTH]]\fP
+.BR \-\-expand\-tabs [ =\f[I]CHAR\f[] [ \f[I]WIDTH\f[] ]]
 .UE
+.TQ
+.BR \-e [ \f[I]CHAR\f[] [ \f[I]WIDTH\f[] ]]
 expand input CHARs (TABs) to tab WIDTH (8)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-F
-\fB\-F, \-f, \-\-form\-feed\fP
+.B \-\-form\-feed
 .UE
+.TQ
+.B \-f
+.TQ
+.B \-F
 use form feeds instead of newlines to separate pages
 (by a 3\-line page header with \fB\-F\fR or a 5\-line header
 and trailer without \fB\-F\fR)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-h
-\fB\-h, \-\-header=\,HEADER\fP
+.BI \-\-header= HEADER
 .UE
+.TQ
+.BI \-h\~ HEADER
 use a centered HEADER instead of filename in page header,
 \fB\-h\fR "" prints a blank line, don't use \fB\-h\fR""
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-i
-\fB\-i[CHAR[WIDTH]], \-\-output\-tabs[=\,CHAR[WIDTH]]\fP
+.BR \-\-output\-tabs [ =\f[I]CHAR\f[] [ \f[I]WIDTH\f[] ]]
 .UE
+.TQ
+.BR \-i [ \f[I]CHAR\f[] [ \f[I]WIDTH\f[] ]]
 replace spaces with CHARs (TABs) to tab WIDTH (8)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-J
-\fB\-J, \-\-join\-lines\fP
+.B \-\-join\-lines
 .UE
+.TQ
+.B \-J
 merge full lines, turns off \fB\-W\fR line truncation,
 no column alignment, \fB\-\-sep\-string\fR[=\fI\,STRING\/\fR] sets separators
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-l
-\fB\-l, \-\-length=\,PAGE_LENGTH\fP
+.BI \-\-length= PAGE_LENGTH
 .UE
+.TQ
+.BI \-l\~ PAGE_LENGTH
 set the page length to PAGE_LENGTH (66) lines
 (default number of lines of text 56, and with \fB\-F\fR 63).
 implies \fB\-t\fR if PAGE_LENGTH <= 10
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-m
-\fB\-m, \-\-merge\fP
+.B \-\-merge
 .UE
+.TQ
+.B \-m
 print all files in parallel, one in each column,
 truncate lines, but join lines of full length with \fB\-J\fR
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-n
-\fB\-n[SEP[DIGITS]], \-\-number\-lines[=\,SEP[DIGITS]]\fP
+.BR \-\-number\-lines [ =\f[I]SEP\f[] [ \f[I]DIGITS\f[] ]]
 .UE
+.TQ
+.BR \-n [ \f[I]SEP\f[] [ \f[I]DIGITS\f[] ]]
 number lines, use DIGITS (5) digits, then SEP (TAB),
 default counting starts with 1st line of input file
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-N
-\fB\-N, \-\-first\-line\-number=\,NUMBER\fP
+.BI \-\-first\-line\-number= NUMBER
 .UE
+.TQ
+.BI \-N\~ NUMBER
 start counting with NUMBER at 1st line of first
 page printed (see +FIRST_PAGE)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-o
-\fB\-o, \-\-indent=\,MARGIN\fP
+.BI \-\-indent= MARGIN
 .UE
+.TQ
+.BI \-o\~ MARGIN
 offset each line with MARGIN (zero) spaces, do not
 affect \fB\-w\fR or \fB\-W\fR, MARGIN will be added to PAGE_WIDTH
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-r
-\fB\-r, \-\-no\-file\-warnings\fP
+.B \-\-no\-file\-warnings
 .UE
+.TQ
+.B \-r
 omit warning when a file cannot be opened
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-s
-\fB\-s[CHAR], \-\-separator[=\,CHAR]\fP
+.BR \-\-separator [ =\f[I]CHAR\f[] ]
 .UE
+.TQ
+.BR \-s\~ [ \f[I]CHAR\f[] ]
 separate columns by a single character, default for CHAR
 is the <TAB> character without \fB\-w\fR and 'no char' with \fB\-w\fR.
 \fB\-s\fR[\fI\,CHAR\/\fR] turns off line truncation of all 3 column
 options (\fB\-COLUMN\fR|\-a \fB\-COLUMN\fR|\-m) except \fB\-w\fR is set
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-S
-\fB\-S[STRING], \-\-sep\-string[=\,STRING]\fP
+.BR \-\-sep\-string [ =\f[I]STRING\f[] ]
 .UE
+.TQ
+.BR \-S\~ [ \f[I]STRING\f[] ]
 separate columns by STRING,
 without \fB\-S\fR: Default separator <TAB> with \fB\-J\fR and <space>
 otherwise (same as \fB\-S\fR" "), no effect on column options
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-t
-\fB\-t, \-\-omit\-header\fP
+.B \-\-omit\-header
 .UE
+.TQ
+.B \-t
 omit page headers and trailers; implied if PAGE_LENGTH <= 10
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-T
-\fB\-T, \-\-omit\-pagination\fP
+.B \-\-omit\-pagination
 .UE
+.TQ
+.B \-T
 omit page headers and trailers,
 eliminate any pagination by form feeds set in input files
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-v
-\fB\-v, \-\-show\-nonprinting\fP
+.B \-\-show\-nonprinting
 .UE
+.TQ
+.B \-v
 use octal backslash notation
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-w
-\fB\-w, \-\-width=\,PAGE_WIDTH\fP
+.BI \-\-width= PAGE_WIDTH
 .UE
+.TQ
+.B \-w\~ PAGE_WIDTH
 set page width to PAGE_WIDTH (72) characters for
 multiple text\-column output only, \fB\-s\fR[\fI\,char\/\fR] turns off (72)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#pr\-W
-\fB\-W, \-\-page\-width=\,PAGE_WIDTH\fP
+.BI \-\-page\-width= PAGE_WIDTH
 .UE
+.TQ
+.BI \-W\~ PAGE_WIDTH
 set page width to PAGE_WIDTH (72) characters always,
 truncate lines, except \fB\-J\fR option is set,
 no interference with \fB\-S\fR or \fB\-s\fR
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:pr#pr\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:pr#pr\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .SH Parameters

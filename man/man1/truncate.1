@@ -15,35 +15,42 @@ If a FILE is larger than the specified size, the extra data is lost.
 If a FILE is shorter, it is extended and the sparse extended part (hole)
 reads as zero bytes.
 .SH Options
-Mandatory arguments to long options are mandatory for short options too.
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#truncate\-c
-\fB\-c, \-\-no\-create\fP
+.B \-\-no\-create
 .UE
+.TQ
+.B \-c
 do not create any files
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#truncate\-o
-\fB\-o, \-\-io\-blocks\fP
+.B \-\-io\-blocks
 .UE
+.TQ
+.B \-o
 treat SIZE as number of IO blocks instead of bytes
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#truncate\-r
-\fB\-r, \-\-reference=\,RFILE\fP
+.BI \-\-reference= RFILE
 .UE
+.TQ
+.BI \-r\~ RFILE
 base size on RFILE
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#truncate\-s
-\fB\-s, \-\-size=\,SIZE\fP
+.BI \-\-size= SIZE
 .UE
+.TQ
+.BI \-s\~ SIZE
 set or adjust the file size by SIZE bytes
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:truncate#truncate\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:truncate#truncate\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .SS Option arguments

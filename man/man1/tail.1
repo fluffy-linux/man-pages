@@ -10,38 +10,43 @@ tail \- output the last part of files
 Print the last 10 lines of each FILE to standard output.
 With more than one FILE, precede each with a header giving the file name.
 .SH Options
-Mandatory arguments to long options are mandatory for short options too.
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#tail\-c
-\fB\-c, \-\-bytes=\,[+]NUM\fP
+.BR \-\-bytes= [ + ] \f[I]NUM\f[]
 .UE
+.TQ
+.BR \-c\~ [ + ] \f[I]NUM\f[]
 output the last NUM bytes;
 or use \fB\-c\fR +NUM to output starting with byte NUM of each file
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#tail\-\-debug
-\fB\-\-debug\fP
+.B \-\-debug
 .UE
 indicate which \fB\-\-follow\fR implementation is used
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#tail\-f
-\fB\-f, \-\-follow[=\,{name|descriptor}]\fP
+.BR \-\-follow [ = { name | descriptor }]
 .UE
+.TQ
+.B \-f
 output appended data as the file grows;
 an absent option argument means 'descriptor'
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#tail\-F
-\fB\-F\fP
+.B \-F
 .UE
 same as \fB\-\-follow\fR=\fI\,name\/\fR \fB\-\-retry\fR
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#tail\-n
-\fB\-n, \-\-lines=\,[+]NUM\fP
+.BR \-\-lines= [ + ] \f[I]NUM\f[]
 .UE
+.TQ
+.BR \-n\~ [ + ] \f[I]NUM\f[]
 output the last NUM lines, instead of the last 10;
 or use \fB\-n\fR +NUM to skip NUM\-1 lines at the start
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#tail\-\-max\-unchanged\-stats
-\fB\-\-max\-unchanged\-stats=N\fP
+.BI \-\-max\-unchanged\-stats= N
 .UE
 with \fB\-\-follow\fR=\fI\,name\/\fR, reopen a FILE which has not
 changed size after N (default 5) iterations
@@ -50,46 +55,56 @@ to see if it has been unlinked or renamed
 with inotify, this option is rarely useful
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#tail\-\-pid
-\fB\-\-pid=PID\fP
+.BI \-\-pid= PID
 .UE
 with \fB\-f\fR, exit after PID no longer exists;
 can be repeated to watch multiple processes
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#tail\-q
-\fB\-q, \-\-quiet, \-\-silent\fP
+.B \-\-silent
 .UE
+.TQ
+.B \-\-quiet
+.TQ
+.B \-q
 never output headers giving file names
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#tail\-\-retry
-\fB\-\-retry\fP
+.B \-\-retry
 .UE
 keep trying to open a file if it is inaccessible
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#tail\-s
-\fB\-s, \-\-sleep\-interval=\,N\fP
+.BI \-\-sleep\-interval= N
 .UE
+.TQ
+.BI \-s\~ N
 with \fB\-f\fR, sleep for approximately N seconds
 (default 1.0) between iterations;
 with inotify and \fB\-\-pid\fR=\fI\,P\/\fR,
 check process P at least once every N seconds
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#tail\-v
-\fB\-v, \-\-verbose\fP
+.B \-\-verbose
 .UE
+.TQ
+.B \-v
 always output headers giving file names
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#tail\-z
-\fB\-z, \-\-zero\-terminated\fP
+.B \-\-zero\-terminated
 .UE
+.TQ
+.B \-z
 line delimiter is NUL, not newline
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:tail#tail\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:tail#tail\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .SS Option arguments

@@ -11,62 +11,80 @@ Print the resolved absolute file name.
 .SH Options
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#realpath\-E
-\fB\-E, \-\-canonicalize\fP
+.B \-\-canonicalize
 .UE
+.TQ
+.B \-E
 all but the last component must exist (default)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#realpath\-e
-\fB\-e, \-\-canonicalize\-existing\fP
+.B \-\-canonicalize\-existing
 .UE
+.TQ
+.B \-e
 all components of the path must exist
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#realpath\-m
-\fB\-m, \-\-canonicalize\-missing\fP
+.B \-\-canonicalize\-missing
 .UE
+.TQ
+.B \-m
 no path components need exist or be a directory
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#realpath\-L
-\fB\-L, \-\-logical\fP
+.B \-\-logical
 .UE
+.TQ
+.B \-L
 resolve '..' components before symlinks
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#realpath\-P
-\fB\-P, \-\-physical\fP
+.B \-\-physical
 .UE
+.TQ
+.B \-P
 resolve symlinks as encountered (default)
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#realpath\-q
-\fB\-q, \-\-quiet\fP
+.B \-\-quiet
 .UE
+.TQ
+.B \-q
 suppress most error messages
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#realpath\-\-relative\-to
-\fB\-\-relative\-to=DIR\fP
+.BI \-\-relative\-to= DIR
 .UE
 print the resolved path relative to DIR
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#realpath\-\-relative\-base
-\fB\-\-relative\-base=DIR\fP
+.BI \-\-relative\-base= DIR
 .UE
 print absolute paths unless paths below DIR
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#realpath\-s
-\fB\-s, \-\-strip, \-\-no\-symlinks\fP
+.B \-\-no\-symlinks
 .UE
+.TQ
+.B \-\-strip
+.TQ
+.B \-s
 don't expand symlinks
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:manual/\:coreutils.html#realpath\-z
-\fB\-z, \-\-zero\fP
+.B \-\-zero
 .UE
+.TQ
+.B \-z
 end each output line with NUL, not newline
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:realpath#realpath\-\-help
-\fB\-\-help\fP
+.B \-\-help
 .UE
 display this help and exit
 .TP
 .UR https://\:www.gnu.org/\:software/\:coreutils/\:realpath#realpath\-\-version
-\fB\-\-version\fP
+.B \-\-version
 .UE
 output version information and exit
 .SH Authors
