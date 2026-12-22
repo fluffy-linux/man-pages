@@ -335,13 +335,17 @@ and as such is always allowed.
 If
 .B LANDLOCK_ACCESS_NET_CONNECT_SEND_UDP
 is handled,
-sending datagrams to explicit addresses of the
+passing an explicit destination address of the
 .B AF_UNSPEC
-family on IPv6 UDP sockets
+family to a datagram-sending call such as
+.BR sendto (2)
+or
+.BR sendmsg (2)
+on an IPv6 UDP socket
 is not supported
 and always results in a denial,
-as if the policy rejected it:
-use a NULL address instead to get the same semantics
+as if the policy rejected it.
+Use a NULL address instead to get the same semantics
 inside and outside a Landlock domain.
 Other uses of the
 .B AF_UNSPEC
